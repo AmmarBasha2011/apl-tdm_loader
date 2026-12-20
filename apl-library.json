@@ -1,0 +1,20 @@
+{
+  "name": "tdm_loader",
+  "package": "tdm-loader",
+  "version": "1.0.0",
+  "title": "مكتبة tdm_loader للغة APL",
+  "description": "مكتبة tdm_loader للغة APL. كلمات عربية للغة APL تلف حزمة tdm_loader.",
+  "entry": "tdm_loader_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tdm-loader"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tdm_loader"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tdm_loader"
+}
