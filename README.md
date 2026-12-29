@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة tdm_loader للغة APL
 
 مكتبة tdm_loader للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tdm_loader`.
